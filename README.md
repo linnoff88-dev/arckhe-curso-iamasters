@@ -1,15 +1,15 @@
-﻿# Curso iAmasters OS
+# Curso iAmasters OS
 
-Curso completo sobre o sistema operativo agÃªntico **iAmasters OS** â€” formato INEMA.CLUB, em portuguÃªs.
+Curso completo sobre o sistema operativo agêntico **iAmasters OS** — formato ARCKHÉ, em português.
 
 ## Estrutura
 
 - **Landing** (`index.html`)
-- **Trilha 1 â€” Fundamentos** (Emerald Â· 3 mÃ³dulos Â· ~2h30)
-- **Trilha 2 â€” Skills Curadas** (Blue Â· 3 mÃ³dulos Â· ~3h)
-- **Trilha 3 â€” OperaÃ§Ã£o** (Purple Â· 3 mÃ³dulos Â· ~2h30)
+- **Trilha 1 — Fundamentos** (Emerald · 3 módulos · ~2h30)
+- **Trilha 2 — Skills Curadas** (Blue · 3 módulos · ~3h)
+- **Trilha 3 — Operação** (Purple · 3 módulos · ~2h30)
 
-Total: **9 mÃ³dulos Â· 54 tÃ³picos Â· ~8h**
+Total: **9 módulos · 54 tópicos · ~8h**
 
 ## Publicar com GitHub Pages
 
@@ -32,33 +32,33 @@ gh repo edit --enable-pages
 Ou via web:
 1. Vai a `https://github.com/<teu-user>/curso-iamasters-os/settings/pages`
 2. **Source**: GitHub Actions
-3. O workflow `.github/workflows/deploy.yml` jÃ¡ estÃ¡ configurado.
+3. O workflow `.github/workflows/deploy.yml` já está configurado.
 
 ### 3. Aceder ao site
 
-ApÃ³s o primeiro push o site estÃ¡ em:
+Após o primeiro push o site está em:
 ```
 https://<teu-user>.github.io/curso-iamasters-os/
 ```
 
 O deploy demora ~1-2 min. Estado em `Actions` no GitHub.
 
-## Atualizar conteÃºdo
+## Atualizar conteúdo
 
 Qualquer push para `main` re-deploya automaticamente.
 
 ```bash
-# Editar conteÃºdo
+# Editar conteúdo
 git add .
 git commit -m "docs: update module 1.2"
 git push
-# â†“ Workflow corre automaticamente
-# â†“ Site atualizado em ~90s
+# ↓ Workflow corre automaticamente
+# ↓ Site atualizado em ~90s
 ```
 
 ## Desenvolvimento local
 
-NÃ£o precisa de build. Abre `index.html` no browser:
+Não precisa de build. Abre `index.html` no browser:
 
 ```bash
 # macOS
@@ -69,26 +69,26 @@ xdg-open index.html
 
 # Ou servidor simples
 python3 -m http.server 8000
-# â†’ http://localhost:8000
+# → http://localhost:8000
 ```
 
 ## Formato
 
-Seguindo padrÃ£o **INEMA.CLUB**:
+Seguindo padrão **ARCKHÉ**:
 - Tailwind CDN, sem build
 - Dark/light mode toggle
-- 3 secÃ§Ãµes por tÃ³pico (O que Ã© / Por que aprender / Conceitos-chave)
-- NavegaÃ§Ã£o rÃ¡pida em cada trilha
-- Modal + pÃ¡gina completa por mÃ³dulo
+- 3 secções por tópico (O que é / Por que aprender / Conceitos-chave)
+- Navegação rápida em cada trilha
+- Modal + página completa por módulo
 
 ## Repo do sistema
 
-VersÃ£o PT-PT do iAmasters OS (a que este curso ensina): [inematds/iamasters-os](https://github.com/inematds/iamasters-os).
+Versão PT-PT do iAmasters OS (a que este curso ensina): [linnoff88-dev/iamasters-os](https://github.com/linnoff88-dev/arckhe-iamasters-os).
 
-Curso por [INEMA.CLUB](https://inema.club).
+Curso por [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/).
 
-LicenÃ§a: MIT.
+Licença: MIT.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
